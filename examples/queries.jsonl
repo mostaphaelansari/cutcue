@@ -1,0 +1,6 @@
+{"language":"en","query":"cargo ship","acceptable":["s001"]}
+{"language":"en","query":"train at the station","acceptable":["s003"]}
+{"language":"darija","query":"قطار داخل للمحطة","acceptable":["s003"]}
+{"language":"darija","query":"الطوموبيلات","acceptable":["s004"]}
+{"language":"fr","query":"tramway rouge","acceptable":["s005"]}
+{"language":"fr","query":"grue et conteneurs","acceptable":["s006"]}
